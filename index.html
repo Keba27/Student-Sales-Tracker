@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charest="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Student Sales Tracker</title>
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>  
+        <h1>Student Sales Tracker</h1>
+        <p>Manage products, sales, and inventory.</p>
+    </header>
+
+    <main>
+        
+<section class="dashboard">
+    <div class="card">
+        <h2>Total Revenue</h2>
+        <p id="totalRevenue">$0.00</p>
+    </div>
+
+    <div class="card">
+        <h2>Products</h2>
+        <p id="totalProducts">0</p>
+    </div>
+
+    <div class="card">
+        <h2>Items Sold</h2>
+        <p id="itemsSold">0</p>
+    </div>
+</section>
+
+
+    <section class="product-selction">
+        <h2>Add a Product</h2>
+
+        <form id="productForm">
+                <input
+                    type="text"
+                    id="productName"
+                    placeholder="Product name"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="productPrice"
+                    placeholder="Price"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="productStock"
+                    placeholder="Quantity"
+                    min="0"
+                    step="1"
+                    required
+                >
+
+                <button type="submit">Add Product</button>
+            </form>
+        </section>
+
+      
+<section class="inventory-section">
+    <h2>Product Inventory</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Stock</th>
+                <th>Sold</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="productList">
+        </tbody>
+    </table>
+</section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
