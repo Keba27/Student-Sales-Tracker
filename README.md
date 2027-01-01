@@ -6,6 +6,9 @@ A beginner-friendly web application for tracking product inventory and sales. Bu
 
 The Student Sales Tracker helps organize product information, monitor inventory, and calculate sales revenue. It was created as a project inspired by student business activities.
 
+   Application Preview
+
+![Student Sales Tracker Screenshot](screenshots/student-sales-tracker.png)
    Features
 
 - Add products with a name, price, and quantity.
@@ -55,6 +58,6 @@ Through this project, I practiced:
 
    Author
 
-Kebeki Tesfaye**
+Kebeki Tesfaye
 
 GitHub: [Keba27](https://github.com/Keba27)
